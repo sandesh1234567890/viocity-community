@@ -78,9 +78,9 @@ $projectRepos = @('drive', 'viocity-app', '.github')
 $teams = @(
     @{ name = 'owners';       permission = 'admin';    repos = $projectRepos },
     @{ name = 'leads';        permission = 'maintain'; repos = @('drive', 'viocity-app') },
-    @{ name = 'ui-team';      permission = 'push';     repos = @('viocity-app') },
-    @{ name = 'backend-team'; permission = 'push';     repos = @('drive') },
-    @{ name = 'qa';           permission = 'triage';   repos = @('drive', 'viocity-app') },
+    @{ name = 'ui-team';      permission = 'push';     repos = @('viocity-app', 'drive') },
+    @{ name = 'backend-team'; permission = 'push';     repos = @('drive', 'viocity-app') },
+    @{ name = 'qa';           permission = 'push';     repos = @('drive', 'viocity-app') },
     @{ name = 'finance-ops';  permission = 'pull';     repos = @('drive') }
 )
 

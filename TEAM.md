@@ -11,10 +11,10 @@ with the team that owns that area.
 | Team | Members (target) | Uber repos visible | Write access | Can merge to main? |
 |---|---|---|---|---|
 | `owners` | 2 (org owners) | all | Admin on all Uber repos | Yes |
-| `leads` | 3 (UI lead, backend lead, QA lead) | all | Maintain on their repo | Yes, with approval |
-| `ui-team` | 12 Flutter devs | all | **Write** on `viocity-app` only | Only via approved PR |
-| `backend-team` | 10 Node/Mongo devs | all | **Write** on `drive` only | Only via approved PR |
-| `qa` | 3 testers | all | Triage on both | No |
+| `leads` | 3 (UI lead, backend lead, QA lead) | all | Maintain on both repos | Yes |
+| `ui-team` | 12 Flutter devs | all | **Write** on both Uber repos | Only via approved PR |
+| `backend-team` | 10 Node/Mongo devs | all | **Write** on both Uber repos | Only via approved PR |
+| `qa` | 3 testers | all | **Write** on both Uber repos | Only via approved PR |
 | `finance-ops` | 2 ops/finance | all | Read-only | No |
 
 Total: 32 seats (30 contributors + 2 owners).
